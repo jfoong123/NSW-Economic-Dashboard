@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-08T23:31:28+00:00",
+  "generated": "2026-11-15T23:53:25+00:00",
   "state_vs_state": {
     "columns": [
       "NSW",
@@ -77,118 +77,118 @@
   "news": {
     "this_week": [
       {
+        "title": "Minns Labor Government to make early learning more accessible for more NSW families",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVm0zazNVRTYyZktraklpNEdqeU1kQ0x1aDZfbDdOWjlqRkMxOE9zaFpXLUhrdGdKd0VadVYxVG5JejViRmtWYXFTUjdLbW10T1NrTGFCNWxzN0V6ODd4ZEJPM0l4Nk9tZlVLVDBhVEM1S1JiZlE2R3hFWlluM09RSmNuMDE5MWNaRTgycGlSN3NDMnpYTHRYRWFlcWxObVhRMmxXY3RzTEx6UHlvYlZLVXpSZzc3clduM1k1cEdyTnpWZnQ0UUE?oc=5",
+        "source": "NSW Government",
+        "date": "15 Nov"
+      },
+      {
+        "title": "NSW Renewable Fuel Scheme will increase gas costs on business",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT01sOWoxam5JX2RCM3lTMk51ZDhqRE9vWmh5bW5TaTJBbkxfZ3luYi05OTVYNHg0MTI5OUticmZLSmZDR3ZhMmZDNU0yaWVKZXpEeFNOYl9FV25tSG9ONDgzV0NXREVQRkZMa0hGdHFvamc3WlotNHVOMWV1T21iSExLV0JjSTR2LUpManI2RHRBQk1XekE?oc=5",
+        "source": "Australian Energy Council",
+        "date": "11 Nov"
+      },
+      {
+        "title": "Announcing the winner of the 2026 NSW Music Prize",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbzVLc1AzNFN2eVpzb3RDZDVXRzhBRlROU2FYQUk5MXR5Qzd1LTBlMXlFc0tqN09hMUhSYWk2V3JhSG5tMHdaVXA5eXBrdUtLZVVPVEhLTHBQNW1Gbk53d1BlczdsbU9fZGpKWUc5VlNLRHd2dkZXMkFoM2ZheFFWQ1ZneU4zYTczVXYzYWRfbFVibHV2Z0hvdEd4aEVYQW9QMWU3aHRtdXc?oc=5",
+        "source": "NSW Government",
+        "date": "9 Nov"
+      },
+      {
+        "title": "House prices up 10pc in some NSW towns as buyers seek affordable life",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONF96RURfYlQyeVRqNGN0c3pLVHZsdV8xWGh3MWVHRDlCTUhMV0xjS0s4MFc1Sy05YWlwc0FuNFpURF9qWlBjTFVXS2NWanJiLU15a09vR3N5a013UEplaGdRMlRNUmRKRFMxSzRwQTM2RzFQLTNCRzJGQlJhNW82N0Z1YnRkZUN0dUxzYjBnUkdtbjVrXzdWd1UtOFAtd3lLMjRwczJTMzFUV3Q3Z01pX0VnUFBfM3k5Y01yVVNBUlZlX09H?oc=5",
+        "source": "AFR",
+        "date": "13 Nov"
+      },
+      {
+        "title": "Katherine Deves among four NSW upper house candidates revealed by One Nation",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWmZCeTJ4RHhBeDVsalh0UVBlODlrSk95T2tEcHNoaDg2VHR0WWpFYmRMX3hCak5ILXBTZWF1OXJycVEzY2VVZHpUZklHZlhQVE5KaHQ3Rk9RN3dlQmMzdmY1UmhNUWRQYjVuS2p2aGpRcDFIdXhtZjhtRDJnYVF2RFphOWlhZUlBRTRoMXFCRk5GdFRtVHBpT1B1TlJ5T0pnaEQyMjYyWFNZMHZUYW9JUmxhOVJqdkRGNVo4cmZDdVdOdlZkWFpPRmRRYXNpclVfanZIcg?oc=5",
+        "source": "The Guardian",
+        "date": "15 Nov"
+      },
+      {
+        "title": "Nangs at centre of new NSW",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkd3VXd2d2dkxEckQ1RzlQbUp3VTFIZEZaX1U1alJKZHc4a0NFT1E4UWJhWEtZVUlhMF9nM1FpTDk0V0hnVmg1VkowZnB6MEEzOXBLMG9yV3FXeVVpZHppOU0yVWFJdUVTYlBqd1ZLRXdYYWNLc09sZTZB?oc=5",
+        "source": "Nambucca Valley News Of The Area",
+        "date": "15 Nov"
+      }
+    ],
+    "last_week": [
+      {
+        "title": "Active transport projects delivered alongside housing in TOD precincts",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOejJDNmdkVHI3aFpXcGNEYl93WGVnN3l5MmN4Z2dsVXZYWFc0dmN1MTRuWjVQQTdNRVZOcXJvUW9mRjBfS1FvOTVXSVFsOWNVVThRVlBKY1ZKQ1FmcHBLcHRobGt0ZEV0OG91Ml9lY1JmMWpzX0cyMGJrQlR2V25OSS15YVV5NzNiNGJoZjFGT2t1Q091djZoYUVkS0hIdw?oc=5",
+        "source": "NSW Government",
+        "date": "5 Nov"
+      },
+      {
+        "title": "NSW Government nitrous oxide rules now in effect",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3pRc0ctWE53em0zTTlGUDZWR1RxaTdsYmlmaWFEZDlHRTJyVW42Q3ZtaGRHSldIbC1ub0dYSWhsM3M2VE1naUhRaVZUa051bm90dTdQQk9rS1IydGo4VjBRRTdDMzJ4QW5pTUZQaGEtVURQaWZLbzVZVUc1cnlBaw?oc=5",
+        "source": "NSW Government",
+        "date": "5 Nov"
+      },
+      {
         "title": "Resilience work underway as South Coast Rail Plan begins",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdk50a0d0SU9BbktHQVpGdG1uQmVZeWxUWmh5ZllkSnBjZTBjQ0dQRkRxeFlQanRLU1lkeDlsUEdWWXQyeENXQlBpTnE5a0dpdVNCREFZTG5HaWhjRll0OHJLekJvTjV4aHRXTlVOSmg2TDFrbGtzazNrSzdEcTBiRElaNzFheW1HV2E3b19yWXJESDg3d1M2NjFSN1dIaDNOSWc?oc=5",
         "source": "NSW Government",
         "date": "6 Nov"
       },
       {
-        "title": "Guns, traps and baits to target 'ballistic' NSW feral pig problem",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWTdkVWxsaXlNUnJKRzlnMUVYeUNBdmwzUXR3d3BjdWtQdnM0OUVLcUdYbndGUVFsV0gwdnV4dVotMjJCS004aWxxZWYwOGs0ZVZtNmJwQWYyc0xkdm4yWTVPQ1MxM05iSjgtOFprNGtlNmFjZDFTcFhCVU53WURGVG5FbVVXMml2Q0Y3czRNQUFmR2U3UUNOMjZjbHNlZUpKWVAw?oc=5",
-        "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-        "date": "7 Nov"
-      },
-      {
-        "title": "NSW Premier\u2019s sly swipe at Albanese\u2019s large spending after latest rate hike",
-        "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNaE1ZdFIyRmVVSU5EUl9vdnZlVEVwckVleHNpV09HNnRLaVRZSnV1dHdOaW9LUGZGY1dqbGNuNDJNV0ZuVUY4ckJVX3doeDNVTmVjc3RnT05GYXRmcEdfbVoyWmFuN19aMVlfT2pYeFExS1VzZzRlaDc0VDQ1X2tLLW43MEF4Z080YVNzdDNFb0hTelZ6U3kycXFTMzZuOVFKakQ2VXdSTmRPaFpPOWtUQWlJTHdOQ21pYVRXNjRIdzlpdHdtOUk4OEF1bXFob2tsMTNNcDItM0JuNXFudzNOQmpxeHpQRzNSZ1BLclFVOUgwbERwZ0pETl85RDdMaExzLXRBZFFxeTFHZFNZdjc4M1o5a1BnVkdWQUM3UFRyblQyTG9TRnFJdTZpUXJCVkVpb0ZRQ2w5WTBPOXU10gHCAkFVX3lxTE5uanpfU1hJWEp2SHJyYW1RQUpUVnNxZ3A5X2hJTEVBV3Z4ZHV3Z1pMUkRFZXNMdkpIQVU5RzdLSHdxaE1jX1IzMmwtb2toOXVwQlFKN0hlQkM5NTN3Uk9nMmZuSlJ6TjFGZUhEbUp0MDNidUdWZHJZSVR4Qi04WjZlVzM3RDVXdThmejZHOWxPa3A1ek9SMHFuTlhzdkNrUlZaVDN2WG1wM2k5RmY5eFlXVmtHWDBEdVFrRFhIQ3BvS2dYM0RKOUh0UnVVY19lSlhZSzQxY2pjNm1aRmtHSXktaHpobWFmWGZuVEZ6eUU2UVBfVmNJMGdqbXJOeDNNMkZ2TFlFSlktQ1BxVzlFLWRLazkyblNFZ3BHSkZPdm5ybEZUUENIaWFieUloLXhxUmtwVmp2aGVzdzBBNG14MFk1Ymc?oc=5",
-        "source": "News24",
-        "date": "6 Nov"
+        "title": "Hundreds more pharmacists to practice expanded scope",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUk5qLXAwQkZqODN0SHRORE1LbUJwR3hOdTlmQllLMXhEWjU2X0hvMlR1MkpzZWtzR1pUVUZrT1ByN2tjdlpWaE9qTnBqeXVDaVpjSl9HWktZT01zVzFRSXhWZDlOOEw1MmlYZGZacTliYWx4OXNOVVRzTmlFTm54Sm1ZSmhEWmxhREpDMHNiRldOTmxsY0YzMEdlLVI?oc=5",
+        "source": "NSW Government",
+        "date": "4 Nov"
       },
       {
         "title": "National Gun Buyback in NSW begins today, industry support grants open",
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWUVjRDFzbk9LdVp1V1prRGNGSWtPcGJvNlFNc04tYUplZHduN2hpSXhlQkFXbWlNUjVRdDRuLUI5eEw3Q0tHT3RPNl9xZy1LcGs1QVdPbTVtXzhZZy03eDIxdjFkeHAyZUszaVhsWEtwZHQ4LVdVOWUwNWlUQ0FrRHkzaUtKOTBQZHhxdEIwbk40OTZtNGFuenZ5bjF0VHFkQ3B4SkNTQnduXzZhNC00?oc=5",
         "source": "NSW Government",
-        "date": "1 Nov"
+        "date": "2 Nov"
       },
       {
-        "title": "Service NSW Mobile Service Centre visiting Buronga and Dareton",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWktwOFhqQ2xSZ0ZNQy1FWWs5TnhUaEN3TFJON2JSVTI2cUoteVdHbVFSV25vdXpsdDV2M3RETVlRTW5mNVJMY0ZraEJoWUtPdnFhUjVqNnlwNXdwbldwY3N1VFRpNm5WdTBYUExHSTJQazI4OFFvQWlKa3dKMldOSWl2S3FzSlloWExHU1BCQnhydllWa1JFNWN2NXRHMlMybkpJRmxR?oc=5",
-        "source": "River 1467",
-        "date": "8 Nov"
-      },
-      {
-        "title": "The secret behind the pub crowned home of NSW\u2019s best burger",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTXFwejhJcnR1OU4zRFJtektQNEQzVnd0Y0VZczRJcGpCU0xtQmxvY1B6OVJSNXA3YXVZX3ZKN2FGNFpkNGtVSWhIeGcyRnR1VWE1M0dtQWUtTjJKSnhDV0JSMFFSMXV3SDZCbV9JeS1saVNJZ0pybmttMmRWQ2hfNEdKTGdVXzB5T0V2RFg4dW9Qd1FkQ2tDZ0ZMQjd4cHVaSkU3eQ?oc=5",
-        "source": "Nine.com.au",
-        "date": "6 Nov"
-      }
-    ],
-    "last_week": [
-      {
-        "title": "Minns Labor Government delivers simpler planning rules to power industrial growth",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcjdCRWV3bkM4OUJaeWx1cU9ucDB3X0ZOaEF0NThJN2trVXI0MnJyZjdQU2ZtSzRmYnNqN2lRemM2dXFpYkI4alNwb3phZnFka2c2OUxJZVhkdV9HVnA2bjZmZFhSTUZYR2ZkcjQ2SEY1X1pJa3R0ck9FUUR0M3VqeEI3YWRxQmdrb2hxNkFn?oc=5",
+        "title": "Investigations into Tamworth\u2019s water future complete",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWWx3MFpZY2RWaldLaVRsTk9UY3dIZ2tJeDdOM1g4MnFRaE1JRkNMNG1vc3l3VHZwTXRsbGtUZm4wZWZpRmpKVW51REpNdWd6X19hS3NZZlZ6STdFWXVwNlBVYklCY2J0cjFpNkZyMGpPcHJQQXU4b0ZXQWJkd0tWeEJqV3U?oc=5",
         "source": "NSW Government",
-        "date": "29 Oct"
-      },
-      {
-        "title": "NSW rides US tech boom but looking to get out of some AI",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLTYyWjhUblhuTkZOOFZBVjNfVVoyM0VVQVhiUjZkc3BfeUs5YWo0eGpfSWN1N21Mb1BGVXQzWDh1cVcxQWp4c1dCdmdHSWxUNmtlU3FKU0U3QmxaLXAxWENlSk5odzhEbnNEOE1Fc1hiUjB5Vk5SVkpjMDJ3ZGJRYmtpWnhsOVVCTmRsTzVSUFNOdEZCTHJEd1FBUy1yUEdfaW5Z?oc=5",
-        "source": "AFR",
-        "date": "30 Oct"
-      },
-      {
-        "title": "Sydney Dogs & Cats Home moves into Kurnell",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2RkdlQ2MyckVaNVdSNU8yMjd4RmtPeElQTUYyQnBtLUNkYThieGlsX0tNb3ZoUldOalZKXzhmMmFNVENSdDM1d1lTYU1VbFF1MmYyTjRSVnBVM0tUcUVHejA0ckt6akZnbXd4UU92US1iVnhmRjlveDZGVWxqZw?oc=5",
-        "source": "NSW Government",
-        "date": "30 Oct"
-      },
-      {
-        "title": "South Coast rail line to be electrified and duplicated in the largest investment in rail infrastructure in generations",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU3RtRGo5SjdvZ2lkTlZtMWt1NEhXZEVNNEU4bE1xXzhBUkt3R3cybThXaEg2QXY0VjFXZHBoSUNSNUlEdkE0QUxmeFpyRkZTOFdveDMzMTJMRWJYYjdoNC1YM3NYc1Y2bFdwS0xmZEhHREZYYTRLcDFUalNSaUV1cmU2VmJraEJDQkdsOTAwMnplMkFqV2hfOW95RlkzLTVwMVhDYzhCMEtrUTExdWRSbWthV3NDRlhCYjdfdUxBS09QQU40MXZ1bl9FZ1JZX3R1ZzdTN0lZTkNmemtNbG5YTi0zWQ?oc=5",
-        "source": "NSW Government",
-        "date": "26 Oct"
-      },
-      {
-        "title": "NSW Government to expedite overdue endoscopies",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVzkwOGlzaDJtVWc0ZUk4ZW5sUGdEbjJxcXZmN1ExSk9lWTB0OS1yZ1dhbGxEcUtVQ3hfcGlLUWRzdHJTTjZfRkY0Z0lQYWRneEFFU1Z4clJUOEFJeGtsS2hKNktOQTQya0UzWjYwc2xFRzdlVEZQQ2hNOWNuOGVyVUZETVJzOGpqM2xJLXd2R29MQ3Jx?oc=5",
-        "source": "NSW Government",
-        "date": "26 Oct"
-      },
-      {
-        "title": "Minns Labor Government invests in TAFE NSW to boost hair and beauty workforce on the Mid North Coast",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYmdnMEpfWXBmNnBtNWpHUmZGQldkWGtPNTBvTFBJQzVyOUVLcXdkeHBhdENDbWN1YU1jdHl2Y1BuekpEd2xPUFhvUURpZDQ1Q2NJLTNUU3hib1V1UTB2aXBvdmFxSVZsN29WTkZOZlZHMUpPSDM1V1pFS3BveUE4M3lGd1JWaEczXzhEdHQ0ZGFoR0hBZEpTdGdnQ2plR0xMTVB3VlNZOXhHTUtFNXJCSTVJUWpWTmVBQlVNaFNXRXBsWklKS2NFc0cxRDBoTzUtWU1V?oc=5",
-        "source": "NSW Government",
-        "date": "27 Oct"
+        "date": "5 Nov"
       }
     ],
     "volume": {
-      "this": 18,
-      "last": 30
+      "this": 22,
+      "last": 31
     },
     "top_sources": [
       {
         "source": "NSW Government",
-        "count": 7
+        "count": 13
       },
       {
-        "source": "The Daily Telegraph",
-        "count": 4
+        "source": "AFR",
+        "count": 2
       },
       {
-        "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+        "source": "Australian Energy Council",
         "count": 1
       }
     ],
     "themes": [
       {
         "label": "Housing",
-        "count": 49
-      },
-      {
-        "label": "Budget",
-        "count": 28
+        "count": 68
       },
       {
         "label": "Cost of living",
-        "count": 18
+        "count": 28
       },
       {
-        "label": "Jobs",
-        "count": 11
+        "label": "Budget",
+        "count": 21
       },
       {
         "label": "Debt & tax",
-        "count": 9
+        "count": 13
+      },
+      {
+        "label": "Jobs",
+        "count": 3
       }
     ]
   },
@@ -3202,7 +3202,7 @@
       "section": "markets",
       "source": "RBA",
       "unit": "",
-      "value": 0.69,
+      "value": 0.68,
       "decimals": 2,
       "period": "2026-11",
       "change": null,
@@ -3255,7 +3255,7 @@
         0.72,
         0.7,
         0.7,
-        0.69
+        0.68
       ],
       "spark_p": [
         "2023-01",

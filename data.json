@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23T00:40:27+00:00",
+  "generated": "2026-11-30T01:53:04+00:00",
   "state_vs_state": {
     "columns": [
       "NSW",
@@ -26,13 +26,13 @@
       {
         "label": "Household spending (TTY %)",
         "vals": [
-          5.6,
-          6.3,
-          7.3,
-          6.3,
-          9.6,
-          7.6,
-          6.8
+          3.9,
+          5.2,
+          5.9,
+          5.3,
+          8.2,
+          8.4,
+          5.4
         ]
       },
       {
@@ -77,10 +77,54 @@
   "news": {
     "this_week": [
       {
-        "title": "Beverly Hills renewal to finally unlock hundreds of homes and jobs",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTBJU3pyQ3RTXzR6S1RyVklGMGdKWVg1YmRrcTJqbmJvRUlLX0RDdW54TTJxRGtuVzdDNng4UXFJSVJ3U2owbGZ3NlZ3QVBPV1gyOFpIcTlnQWhKYU1sZDFMUXFCbHRLakhiZmc2enRrWlo5UXFMRUw4VDZKOU96d3M1QlR2TnYtVUVYWWRtR0FCY0lHdWdYbHZkTGhoQXBxNXJGOGFwQzFMNmJvbDcw?oc=5",
+        "title": "Labor slashes debt and deficit. Again.",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb1NwSUdheFNEYTYzdlowTWt4MEVxOHpXYWFULVVGUmFZQ3ZCSmg0a3RTSXo0UXg4WkswYVJmT3lrczE4d0tHaXQxeFlHeEVIbWM4UjloX2IwUzlSbktDSmZMV3gwSEIzMy1NdTlmMVFaT0FuQzJPVlRsWGN3QmVZM2RmNUx4TlU?oc=5",
         "source": "NSW Government",
-        "date": "20 Nov"
+        "date": "27 Nov"
+      },
+      {
+        "title": "House price plunge has wiped 3pc off NSW revenue",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcGl4dEFOdW1EVEQ4cjhBTlF1UHV4SFcyUjluWjVMa28xeW5feXJ1Mnd5Z214MHE2YUlJdW1kcFVUR3RGSlJodGFrdkJiMGhVbTJPWmZlRnl4ZUVzdWREeWdLNGs2Tkcta0JIZ2ltb25GUl82MWg1TXA4akh2aXhOUnVxcWs1U3U3UmRaS2VRV1BwYnlIbS1KU1RJVXNGNUk?oc=5",
+        "source": "AFR",
+        "date": "27 Nov"
+      },
+      {
+        "title": "Infrastructure investment to support future housing growth in West Dapto",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTERxODUtcHhPSXUtR0dmZ0JpNTRERlFHM25QNzNHWXIxUjBpMnQ0R2lGWjNsVFdLY1N5VlpmUTIxaTlvd2t4UmY2c2NvUnoxWFBhMzBkck1zeDhaQURUWWM3QlItenN6U09JRndiOWZhdnBneWhsUy1hNDJxT3ZaNzFGNjNRNFl3endFckc0V2p2RG9aNFhOeFBCOHNLc09neGFMdnM4RGNKakJ4Wm84SXktcw?oc=5",
+        "source": "NSW Government",
+        "date": "26 Nov"
+      },
+      {
+        "title": "The ominous warning for NSW in the Victorian Labor wipeout",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemlocjYtTmZjY3Y2Nm1FVHJoY0w1amh1M2JGeldyalRjQjRVeEI0Q2NJM1JqYzh6TURmc2RRTktMM0lCbEVJZ2J0eGc5R0R4V3JwdzlCTU9ZaDdRM2s5STNDMVN2cW5mNm1kQzlYZTNsYndaRjJYcEluQmJtLV9wTHFkMnNlQlBxWms2VzBKQ2N1bW16LVI0dlNpX2trcWxtR2xyZlRId01CejZLek5IX01EdGFHZw?oc=5",
+        "source": "SMH.com.au",
+        "date": "29 Nov"
+      },
+      {
+        "title": "Pittwater Online News",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQVN2ZlFSUEo2c0djc2FvRXFkcWlDRWRteG42RXNtdGE2UXE5TkFWY0NVcDQ1R1NGX0ZCNkpBR1pid282MkJJcHUxRFRYLVVtUlV1c3V5Ry1TMHN4dHM2VGNvMjBQUVB5ZmRNZDRXUmhtWERsZ280UXhkaUlIR2h3VU5zQUNqOUdncWc?oc=5",
+        "source": "Pittwater Online News",
+        "date": "29 Nov"
+      },
+      {
+        "title": "Out of site: Tax up as land values decline",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMnpBY0t6MUE4T0lEdkE4dHFUeUo5dkNtWGtNa3liQkpCTzZ6eDJ1azBTNVAtUTlBRm5mTmplMmwyVldQVmVXejJwUmZLWnoxZUJmUGRIcF9MRTQzNVk3WWdSeVEtMDFjZDhHejlxaW1wYzdnQm14TEw3QnVqRGtWeUs1bGhnNmpKNjBkUV8zNGo0bDFTbTgyUkdWMWVSRF9nNnBTS0l4RHUwa1o1T2dGT1VXQ1lER1dJZU9FZzNzLWR3Z3kwUjRJYm9NeEZqcUVlX1FMeV9nejZlQWQzQUU2Z0U5LUViY3JhNTV6cnJETGM0SnhX?oc=5",
+        "source": "The Daily Telegraph",
+        "date": "28 Nov"
+      }
+    ],
+    "last_week": [
+      {
+        "title": "NSW expands support for wildlife rescue, rehabilitation and emergency response",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb3llSHM2TzU4QnB6VmNjME9LSmR4MnZIUXdUN0thR3pVSjBnYkVHNjlVdEU4Q2ZTc3ZHZlZ0RmNnQld6ZHhFUFRLTzVEclJiZExHb2xLaFZ3cUpvT2k1QTdjNng2amRwNHhjQ055Y3AwQ1J5ZGc1TUVBd3VwT0JBcTltNHRUdw?oc=5",
+        "source": "NSW Government",
+        "date": "17 Nov"
+      },
+      {
+        "title": "Insurance tax reform wins unanimous support ahead of NSW election",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2lYQkJ0ZkJ6RmFlT0pMUklqLTA1OGtDRlg4X1dLSVlMZzZWdTlNcUhtWlIwNy1CaV9zY01lVjVseUk2bXRVVEI0NHBYUk5yVWF6U2VZNlRGTWJ2VlF4LTBrTnlweGRsSkJsYXdNRjJGeWZla1l4N1FyN2xvRGhzb2ZTX2JDcjc1VFV6YW1nZHBfeFNoa2xJVEN1X1k3VkNwQVk2cWFCSDZEdkE?oc=5",
+        "source": "Insurance Council of Australia",
+        "date": "18 Nov"
       },
       {
         "title": "Rate rises and federal tax changes risk \u2018blowing\u2019 NSW surplus",
@@ -89,80 +133,36 @@
         "date": "18 Nov"
       },
       {
-        "title": "Update on Western Sydney Airport Metro negotiation",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVR6cGxVTExtY1FHQ1NuaXVXMDN2SWlmSFB2MHRhaWlaenZCUDNVYnNTZTZuSHU4U2d1ZVF3MHNuVEJPb3JJd3NPeDZpUVZFM2RhRGVxakE5RDRCbC14YTdzWTg4aU5SN1kteGF4NVNPYllMYlVNeGRja0JxVkxJUk40YmtQY1JRRFBETzgtY2dNRXFoLUhIak13?oc=5",
-        "source": "NSW Government",
-        "date": "20 Nov"
-      },
-      {
-        "title": "NSW offers students fee-free construction training",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1FGaXZ5elhEcVFzUWVOUEJCZVoxbEhORGRBTlJnMWZvd3VLcllZeDRYZ2Q5WHpXcVFBZGtvb1VOUXl2QlRUZVRrdW5YaHMzc2U0cjVTVHNJNXZqWTB2UlRHNVBhYnZVd0dnMXJwdy1JUUJ3LUNMb081djVuUmRROC1rbzJUTG1BQkhqRWtoNC1ld00?oc=5",
-        "source": "Inside Construction",
-        "date": "20 Nov"
-      },
-      {
-        "title": "ABC Gives NSW",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBONzRBaklBRzVWS3gwRHZRZTJvQjN3RXVZenA4elNoWFFBOXhfbGpzNTQzOE01bnJnVE9QcE5ldWdJWjMtMnlCekhpRUlwdEpEMkpwNTMyZ2Q5dno0OHhnZEtDSjU1emxHeFdxU05OZjQ?oc=5",
-        "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-        "date": "20 Nov"
-      },
-      {
-        "title": "Newman wants to lead NSW but \u2018my wife doesn\u2019t want me to win\u2019",
-        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVklrMjRXUVplMkNxWkhURHlZQVAxRUpMNHVmN0R4Ykw4RUtubWtBODFaM3AyendITVdxSHRZMDNXeGlkVk4tYWItbWJFVXlLV2Y2Sll6WDZLUjJZZVZsdVh2d1hkSDVTbDBLQW9tMW1QMTNZLWRrRmRsdXRBQy12MWU0NmRqZm1Rc1FZb2ZaRng4cmRqMk1OLTNadXRzQlU4WVZvSl9mcExnbzl1WmMtWGJwMlMxRW9BOXZ1emRJNm9OMENnZldQWV9raEMxSTlMQXN4RDdLQUdaVWlDZ3NyTzQxbDN4MzR3WUNpYkFmOTdRS2daX0dWMFgwSTNlTW53X1QxelNYTTM?oc=5",
-        "source": "The Daily Telegraph",
-        "date": "21 Nov"
-      }
-    ],
-    "last_week": [
-      {
-        "title": "Minns Labor Government to make early learning more accessible for more NSW families",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVm0zazNVRTYyZktraklpNEdqeU1kQ0x1aDZfbDdOWjlqRkMxOE9zaFpXLUhrdGdKd0VadVYxVG5JejViRmtWYXFTUjdLbW10T1NrTGFCNWxzN0V6ODd4ZEJPM0l4Nk9tZlVLVDBhVEM1S1JiZlE2R3hFWlluM09RSmNuMDE5MWNaRTgycGlSN3NDMnpYTHRYRWFlcWxObVhRMmxXY3RzTEx6UHlvYlZLVXpSZzc3clduM1k1cEdyTnpWZnQ0UUE?oc=5",
-        "source": "NSW Government",
-        "date": "15 Nov"
-      },
-      {
-        "title": "NSW Renewable Fuel Scheme will increase gas costs on business",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT01sOWoxam5JX2RCM3lTMk51ZDhqRE9vWmh5bW5TaTJBbkxfZ3luYi05OTVYNHg0MTI5OUticmZLSmZDR3ZhMmZDNU0yaWVKZXpEeFNOYl9FV25tSG9ONDgzV0NXREVQRkZMa0hGdHFvamc3WlotNHVOMWV1T21iSExLV0JjSTR2LUpManI2RHRBQk1XekE?oc=5",
-        "source": "Australian Energy Council",
-        "date": "11 Nov"
-      },
-      {
-        "title": "NSW\u2019s latest news Instagram account has an unlikely group behind it: the Labor party",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmxud0s4NjBLZHJzemdIZG1qUlRueHp2MkRmYi1YajdiemptN1RfZnRGZ1RIZDNESVdlMDE3VEZ5VHVnYVRVVGVPdnAwQVBHd3dlNTlucnZRUzVCT29LamtwRGxnanUtNmhscVFHUDJ3ZUpMYnVRVkxieFdtUG1IQVdBRFZJb0s1ZEFqMkw1RzhvRkxTN2JXY01hbE1jQQ?oc=5",
+        "title": "NSW halts new law to crack down on underquoting by real estate agents at 11th hour",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNzNtRHM5aGVmRHJPRmVqYzBNQXZQd20za0tJR0tfRHAxdkNEcFRLY3dQaThsUDJEQXNCMVkwV2hUTzRDTDRZcGRmTTgzcjV5WUl3bW5jbzlaTnczeTl2T2p5SVozSzNEd3Q2UlYxZGZDWm5CTVV2b3dtci0tLTg3X3M3cGpaVVpPa2F4MVd5bTh6OGdLOVV4ZmhKMUVBcVdqNnRUMXNkQzByQnk5QUw2MEczLWFnS2lZSW9UbUtoWktUMFpXYjhTaUxrSVZzbzhmNmMw?oc=5",
         "source": "The Guardian",
-        "date": "12 Nov"
-      },
-      {
-        "title": "NSW halts new rules for homeowners hours before they take effect: 'Different housing market'",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdmdwSWUxYl8yMVA4RjJqSUhwb2JSRHhBNzZnai1vS21XbW5tVHUzN1FsRzhwZ25iakE2ZVlIM1lhUkJnT2o0bG1qbUo1aExEY0paUW1Lb1N5aGpQcVNyNkhCV2ZDRFJGZDFvUXFtbjd5THZEZUNETnV5YTBBZUtDeDV6b0xlbm50MFlHQmQtSVFvcG5lTmFPTURVUzdGMnpIM2I4VmQxZnR6YWljYUxHRV93ZUJXd2lHekZZV3pvLTh1Qk9LbXJhWkgyd0J1MkRYdUpZMA?oc=5",
-        "source": "Yahoo Finance Australia",
         "date": "16 Nov"
       },
       {
-        "title": "NSW real estate laws shelved day before coming into effect",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnNvQURBbDN2WXZ3RjdNV2JScGEzMFVKM1pHSTU1VjRTXy0yb2VpV2t2YVR6V0NfY3Y0YV9VZXRrYWJBNHNDYnVEM0xEczZGSHJRRml2Z05Qd3BDZUJaTWdpRHl0U3dFM016VC1ZcVNFZ1h6WXhyV2k0NVAyZ19wNTVfOGJQTDVLMkN4cWJkUUJRd3lQSUhUVTRB?oc=5",
-        "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-        "date": "16 Nov"
+        "title": "NSW Economy Slumps Behind Nation Under Labor",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGxOLTJSZ2wyOXQwVktOdjFXR3o1Z05YdnVnQmEzV0doWXNvbS10Qm54dzNoUjk4NXF5REZWcmoxcTZGNHh0WUZxZWYtdVdLLVVYRzBhYU82TXMxajlsSDNSMURWY19CWVBsbTkzLU5udmlBclRjemtmZUdWZGRtWWZqLW83NWM?oc=5",
+        "source": "Mirage News",
+        "date": "18 Nov"
       },
       {
-        "title": "129 additional frontline security staff for 27 NSW hospitals",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOXzJpbTIySkRidkRUd19sd2ZkZU9oMHQxRDdRZjhaLXFERVZ1YWRyQ3RsTVlEcTJ3RHVpZ0dOTVhSUjlneUxJOXFQaHhhNEx1YVBfWUFaMlF6UEd3bHVENy1ZUlpHNExVTVhJSmRHb2s4WGtaZTZHa3lJclY5SkR1MkNjQ2p5NGIzbmhRME1feTFxc1dzT3ljVjg1VHZVc0pYMmJOOTdmdw?oc=5",
-        "source": "NSW Government",
-        "date": "11 Nov"
+        "title": "Housing slump prompts \u2018backflip\u2019 on underquoting changes",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNamV3U0hSMjBIOTdjLUlEdERjaFY4M0RLLURHb3pBWGlSSEY0ZXo3aC1kVGFhTWJ1a0lQaEJfay01MFZoazdIc2JRQ1lFS0pDMURXaVBaUWRSYVA1MkQySkJaYkd3OXpuOWc2VVFNT3p5TVRjaUNQUm5ZWHpXUHJzVU1QZ0Z2MXNwb3ZOM2VQSVBwSmtFdDk1SEtWNW9JNFhZalJaM21GQlZhMzZURkE0NnpTeDNZSGI3UEoybl8yLUNaRWIzTTJGZjBESXhCY3E5aGpwbEFySldVY0M3SlpPVVpR?oc=5",
+        "source": "SMH.com.au",
+        "date": "16 Nov"
       }
     ],
     "volume": {
-      "this": 23,
-      "last": 28
+      "this": 13,
+      "last": 36
     },
     "top_sources": [
       {
         "source": "NSW Government",
-        "count": 11
+        "count": 5
       },
       {
-        "source": "The Daily Telegraph",
-        "count": 3
+        "source": "Wisevoter",
+        "count": 2
       },
       {
         "source": "AFR",
@@ -172,23 +172,23 @@
     "themes": [
       {
         "label": "Housing",
-        "count": 71
-      },
-      {
-        "label": "Cost of living",
-        "count": 30
+        "count": 67
       },
       {
         "label": "Budget",
-        "count": 29
+        "count": 31
       },
       {
-        "label": "Jobs",
-        "count": 25
+        "label": "Cost of living",
+        "count": 20
       },
       {
         "label": "Debt & tax",
-        "count": 22
+        "count": 19
+      },
+      {
+        "label": "Jobs",
+        "count": 16
       }
     ]
   },
@@ -2234,9 +2234,9 @@
       "unit": "%"
     },
     "cpi": {
-      "value": 4.3,
-      "period": "2026-09",
-      "change": 0.4,
+      "value": 5.1,
+      "period": "2026-10",
+      "change": 0.8,
       "change_kind": "pt",
       "direction": "up",
       "spark": [
@@ -2257,7 +2257,8 @@
         4.0,
         3.2,
         3.9,
-        4.3
+        4.3,
+        5.1
       ],
       "spark_p": [
         "2025-04",
@@ -2277,11 +2278,12 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
       "year_ago": {
-        "value": 3.4,
-        "change": 0.9,
+        "value": 3.6,
+        "change": 1.5,
         "change_kind": "pt",
         "direction": "up"
       },
@@ -2384,117 +2386,118 @@
       "unit": "%"
     },
     "spending": {
-      "value": 5.6,
-      "period": "2026-09",
-      "change": -1.0,
+      "value": 3.9,
+      "period": "2026-10",
+      "change": -1.7,
       "change_kind": "pt",
       "direction": "down",
       "spark": [
-        2.6,
-        5.2,
-        4.1,
-        4.7,
+        2.9,
+        5.5,
+        4.3,
+        4.8,
         5.6,
-        6.5,
-        5.2,
-        6.3,
-        4.9,
-        4.5,
-        3.7,
-        3.7,
-        5.0,
-        1.0,
-        2.8,
-        0.6,
-        -0.2,
-        -1.5,
-        -0.2,
-        -1.1,
-        -1.2,
-        -1.3,
-        -2.4,
-        -1.7,
-        -2.0,
-        -3.5,
-        -8.0,
-        -25.3,
-        -12.6,
-        -5.3,
-        -0.5,
-        -3.7,
-        -2.8,
-        -1.6,
-        -0.7,
-        -1.6,
-        -2.7,
-        1.2,
         6.4,
-        34.7,
-        14.8,
-        3.7,
-        -11.8,
-        -10.5,
-        -7.8,
-        3.2,
-        6.5,
-        6.7,
-        7.8,
-        12.0,
-        13.5,
-        13.8,
-        16.3,
-        20.8,
-        36.9,
-        40.3,
-        36.6,
-        22.5,
-        17.4,
-        17.2,
-        18.4,
-        13.0,
-        10.7,
-        9.3,
-        6.9,
-        5.4,
-        4.7,
-        4.5,
-        5.3,
-        2.0,
-        3.7,
-        2.4,
-        3.7,
-        2.8,
-        2.4,
-        2.1,
-        2.2,
-        2.8,
-        1.7,
-        1.9,
-        -0.1,
-        2.8,
-        2.0,
-        3.7,
-        1.5,
-        3.3,
-        3.7,
-        3.3,
-        3.9,
-        4.5,
-        4.2,
-        3.2,
-        5.0,
-        5.2,
-        5.7,
-        4.0,
-        4.2,
-        3.3,
-        5.4,
         4.9,
-        4.8,
-        4.8,
+        5.8,
+        4.3,
+        3.9,
+        3.0,
+        3.0,
+        4.4,
+        0.5,
+        2.4,
+        0.3,
+        -0.2,
+        -1.4,
+        0.2,
+        -0.6,
+        -0.6,
+        -0.6,
+        -1.5,
+        -1.0,
+        -1.1,
+        -2.7,
+        -7.4,
+        -25.0,
+        -12.3,
+        -4.9,
+        -0.2,
+        -3.5,
+        -2.6,
+        -1.7,
+        -0.8,
+        -1.6,
+        -3.0,
+        1.0,
         6.3,
+        34.8,
+        14.6,
+        3.4,
+        -12.1,
+        -10.8,
+        -8.2,
+        2.8,
+        6.0,
+        6.2,
+        7.3,
+        11.5,
+        13.1,
+        13.4,
+        16.0,
+        20.6,
+        36.7,
+        40.2,
+        36.8,
+        22.9,
+        17.8,
+        17.6,
+        19.0,
+        13.6,
+        11.3,
+        9.8,
+        7.4,
+        5.9,
+        5.2,
+        4.8,
+        5.5,
+        2.3,
+        3.9,
+        2.6,
+        3.8,
+        2.9,
+        2.5,
+        2.2,
+        2.2,
+        2.7,
+        1.7,
+        2.0,
+        -0.1,
+        2.9,
+        2.1,
+        3.8,
+        1.7,
+        3.5,
+        3.8,
+        3.4,
+        4.1,
+        4.6,
+        4.4,
+        3.3,
+        5.1,
+        5.4,
+        5.8,
+        4.1,
+        4.3,
+        3.4,
+        5.5,
+        5.0,
+        4.9,
+        4.9,
+        6.4,
         6.6,
-        5.6
+        5.6,
+        3.9
       ],
       "spark_p": [
         "2018-01",
@@ -2601,13 +2604,14 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
       "year_ago": {
-        "value": 5.0,
-        "change": 0.6,
+        "value": 5.4,
+        "change": -1.5,
         "change_kind": "pt",
-        "direction": "up"
+        "direction": "down"
       },
       "id": "spending",
       "label": "Household spending (NSW, TTY)",

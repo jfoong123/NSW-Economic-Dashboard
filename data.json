@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T01:53:04+00:00",
+  "generated": "2026-12-07T01:48:21+00:00",
   "state_vs_state": {
     "columns": [
       "NSW",
@@ -38,13 +38,13 @@
       {
         "label": "Building approvals (12m, '000)",
         "vals": [
-          52.4,
-          54.4,
-          47.5,
-          16.1,
-          25.7,
+          51.9,
+          53.8,
+          47.8,
+          16.4,
+          25.9,
           2.7,
-          203.4
+          202.8
         ]
       },
       {
@@ -77,6 +77,44 @@
   "news": {
     "this_week": [
       {
+        "title": "More than 32,000 homes to be built for NSW first home buyers",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYnM4azFzNENjT3o2dmpicVlrUEhBeEEwNWlVeUtxbjR1c21YaThKTlJRaVhsWHZkaTRQeWZOZVBUTDQ1TXNuSnZhdFg0akR5NlhRcGh6aHMtR2Zpd0g4WVU1RGFDQmxRNHU0clVnSUM0TmJmVUlHTkpWM1g5R0EycjRQZw?oc=5",
+        "source": "NSW Government",
+        "date": "1 Dec"
+      },
+      {
+        "title": "NSW WELCOMES THE 2022-23 FEDERAL BUDGET",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMVVaT2pjS0RabFFYZWp0akhoOXFENWNmS3hfQzRVX2NnQ05fb05uT1hzanllTlpUMXBLZjFFaG15VTZWeGVGSlI1cVdOVS1DcEd3M1VVeEZkNnJTMlQ5RkJPRHhoSWdfNEUzUWNPZHlKSS1Bc0tuR3F2VktDTEdnbnFVZnhUTFJpMnY4UzlLT3I1b0tPUGc?oc=5",
+        "source": "Sydney Times",
+        "date": "6 Dec"
+      },
+      {
+        "title": "Should Chris Minns be worried after Labor\u2019s Victorian election disaster? Five ways the NSW vote could be different",
+        "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRTY2XzNZQ0dQTmpCRDRjTVBQSENjWWtINFo4cWtiRlFMaUVieElNdW9rTVlvSnVSbFNhSGF4aE5qWElZR1FJSTg5XzRYRmVOcnJQXzVJeWdpMjBuYThoSTdUX2tHaHQ1RTJnQWh6RTdiVnlBeTEtYUxjUmRaaTdnYmRjOS1LaEFtNjlvdlFHLVVSZXpuRmY3N0ZzQVM5SjNBLVVWUFR4RjV0RGM4M3QtUHI4ajd2d3RmdnpUQXMxUGVsczM0b0ZEQmQySjhmQ1gwRFNsRkJ1a1FlWGd3c2ZkT0JTT1RSNmgwN2Q0UWFvOG5NOU1xbnhFT215Y1BXS3VSU09FTQ?oc=5",
+        "source": "The Guardian",
+        "date": "1 Dec"
+      },
+      {
+        "title": "NSW Greens bank on economy to replicate success in Victoria",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeUk5T1pWMDhaTTh3eEt1M1Ayek9HMW5GdElqWER6OW5uckh6Q2xOWTJYbVo4V0xvcEt5OTRCUlU4WkktbHc0RG1PODJWOVdiczZpMUNWRWlGZ0d3XzF3TlNqSlEwOVMwN2hIRVhnNVhKbGtZcnE4YmpVUzZLbkIxWHFkSmVuWlZZa1FQckl1cWxvaDBpMXFESkl0NjQ4dDFRbUFQN2E4YWUxX080azZTUDVZNUQ0UG8?oc=5",
+        "source": "SMH.com.au",
+        "date": "3 Dec"
+      },
+      {
+        "title": "First Pattern Book homes delivered in just 13 months",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTVpBOG5XY3RlMWV1Ny0tOHJmcDZfSTktVV9EckRlSmYyQkdLX1VKcmNKcTJxMXVIR2lvaU5vMUNHSHBZbFk2U2tuSllKc3U3UFh6Q2cyWWtVVU5GcFhpTnFEUXhuVWIyVkZ4VnQ0UDBhLWJKQTVaaUFiUFh3X0tEdTVxS2lPYlVzX196Y0xZMDRObFRwcEVIRg?oc=5",
+        "source": "NSW Government",
+        "date": "5 Dec"
+      },
+      {
+        "title": "There\u2019s help available for NSW households with everyday expenses",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQlhkV09sWUE0REJPa2d2MGhkbjFqcXZJalVERndyM2lqOEtDdlN4LV9NS3h1c3JVRGQyZy0wdjcyeEgwOG9wWVphbXJfcksyNzJVZmJZXzM2YTIzTjJ6S3lmVG50SkZxTHBuUEQ5Yzl2VG5HdXZqLWxOUUt5S29mbkJB?oc=5",
+        "source": "Indian Link",
+        "date": "2 Dec"
+      }
+    ],
+    "last_week": [
+      {
         "title": "Labor slashes debt and deficit. Again.",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb1NwSUdheFNEYTYzdlowTWt4MEVxOHpXYWFULVVGUmFZQ3ZCSmg0a3RTSXo0UXg4WkswYVJmT3lrczE4d0tHaXQxeFlHeEVIbWM4UjloX2IwUzlSbktDSmZMV3gwSEIzMy1NdTlmMVFaT0FuQzJPVlRsWGN3QmVZM2RmNUx4TlU?oc=5",
         "source": "NSW Government",
@@ -95,65 +133,27 @@
         "date": "26 Nov"
       },
       {
-        "title": "The ominous warning for NSW in the Victorian Labor wipeout",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemlocjYtTmZjY3Y2Nm1FVHJoY0w1amh1M2JGeldyalRjQjRVeEI0Q2NJM1JqYzh6TURmc2RRTktMM0lCbEVJZ2J0eGc5R0R4V3JwdzlCTU9ZaDdRM2s5STNDMVN2cW5mNm1kQzlYZTNsYndaRjJYcEluQmJtLV9wTHFkMnNlQlBxWms2VzBKQ2N1bW16LVI0dlNpX2trcWxtR2xyZlRId01CejZLek5IX01EdGFHZw?oc=5",
-        "source": "SMH.com.au",
-        "date": "29 Nov"
+        "title": "Toll refund scheme deadline approaches for NSW motorists",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMTkxc3pOdTRlcm00N2o2VUszems3WjBsa0tlY0tZWUY3WnFtRUd3ZlhFanQ1VlRSV19FcWhvTndHcTBwZ1FlRThmQTdnRnRGOW1QU0pVdnlOTzZab1hQWm1fLWxmaWRPdDZMdVRXM25PbG1fMnNCM2RiUXQxVHFOM09DYl96aDBsWWtYcHZkel94LTFvcE9NaEtB?oc=5",
+        "source": "CarExpert",
+        "date": "26 Nov"
       },
       {
-        "title": "Pittwater Online News",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQVN2ZlFSUEo2c0djc2FvRXFkcWlDRWRteG42RXNtdGE2UXE5TkFWY0NVcDQ1R1NGX0ZCNkpBR1pid282MkJJcHUxRFRYLVVtUlV1c3V5Ry1TMHN4dHM2VGNvMjBQUVB5ZmRNZDRXUmhtWERsZ280UXhkaUlIR2h3VU5zQUNqOUdncWc?oc=5",
-        "source": "Pittwater Online News",
-        "date": "29 Nov"
+        "title": "Chris Minns urges spending cuts as Labor reckons with Victoria election fallout",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZlk3WEJsQTY5SkFyOEhYOGpqbHdzMmFXWmFsaEl0anFNWE1vcUVEbGVuY3lMUlVwQnFlOFZkWHMtYUpMRFlmdGFjeG1MRHNHSHRLVDE3UFY0eWlSbHBYVlItaF93LVlKZm1COFZMcm1ZNHVNWlZHTzNjVHdlcFpPZ3ZramcydDBTOG4xUENvSm5LTEhDdmNKcnpFQUxmUmM0dW1abWNHZDA1VDk1RVR4OU5yZ3FoVFhKXzVPUkJrYWpVcHJGcFVnNHZ3cDVaODRzWEJzN1Bn?oc=5",
+        "source": "The Guardian",
+        "date": "30 Nov"
       },
       {
-        "title": "Out of site: Tax up as land values decline",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMnpBY0t6MUE4T0lEdkE4dHFUeUo5dkNtWGtNa3liQkpCTzZ6eDJ1azBTNVAtUTlBRm5mTmplMmwyVldQVmVXejJwUmZLWnoxZUJmUGRIcF9MRTQzNVk3WWdSeVEtMDFjZDhHejlxaW1wYzdnQm14TEw3QnVqRGtWeUs1bGhnNmpKNjBkUV8zNGo0bDFTbTgyUkdWMWVSRF9nNnBTS0l4RHUwa1o1T2dGT1VXQ1lER1dJZU9FZzNzLWR3Z3kwUjRJYm9NeEZqcUVlX1FMeV9nejZlQWQzQUU2Z0U5LUViY3JhNTV6cnJETGM0SnhX?oc=5",
-        "source": "The Daily Telegraph",
+        "title": "Sea change towns lead fall as housing downturn hits regional NSW",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb2pFYXBqZ1FhTzlNOFllTndXallFYWhmWk9MNy11X3ZMM2F6WHdrRTlLdERVZFFqVTY0amJRd29NTDA2UzIwX3M4aGtRazVKOGtTejJGYU1qYktQakRLeVo5V2NmM01PTjlnTWhtZzc1RWZQS1d4RTdwa3FXLUI0cXh4anp6SUlBM0o4b3BkZU9BVTZWRDFvVVZUZWJHYXlCdEZnS3N0OGNkUTl3?oc=5",
+        "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
         "date": "28 Nov"
       }
     ],
-    "last_week": [
-      {
-        "title": "NSW expands support for wildlife rescue, rehabilitation and emergency response",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb3llSHM2TzU4QnB6VmNjME9LSmR4MnZIUXdUN0thR3pVSjBnYkVHNjlVdEU4Q2ZTc3ZHZlZ0RmNnQld6ZHhFUFRLTzVEclJiZExHb2xLaFZ3cUpvT2k1QTdjNng2amRwNHhjQ055Y3AwQ1J5ZGc1TUVBd3VwT0JBcTltNHRUdw?oc=5",
-        "source": "NSW Government",
-        "date": "17 Nov"
-      },
-      {
-        "title": "Insurance tax reform wins unanimous support ahead of NSW election",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2lYQkJ0ZkJ6RmFlT0pMUklqLTA1OGtDRlg4X1dLSVlMZzZWdTlNcUhtWlIwNy1CaV9zY01lVjVseUk2bXRVVEI0NHBYUk5yVWF6U2VZNlRGTWJ2VlF4LTBrTnlweGRsSkJsYXdNRjJGeWZla1l4N1FyN2xvRGhzb2ZTX2JDcjc1VFV6YW1nZHBfeFNoa2xJVEN1X1k3VkNwQVk2cWFCSDZEdkE?oc=5",
-        "source": "Insurance Council of Australia",
-        "date": "18 Nov"
-      },
-      {
-        "title": "Rate rises and federal tax changes risk \u2018blowing\u2019 NSW surplus",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaG1hclJxYWVVVC11Sm1VbEVHRUlSb1pPX3VaS2ZZcVBDU3hJempCSE0zZlNpXzk4aG5CRFFhNDR1cENJd0hWUWJYZEo2clFZd29yOWNsbnBwc1pZUF9SVjZuSTZJSzlyeDY1eHhTTWN2MmpUQndkVl9nYVNpbGdZMVRqT29WQlMzQmtmNTVoV0xyaWdIeXN3NXZlVVVsM2xuZUItM0xHaER5LXp6ak1V?oc=5",
-        "source": "AFR",
-        "date": "18 Nov"
-      },
-      {
-        "title": "NSW halts new law to crack down on underquoting by real estate agents at 11th hour",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNzNtRHM5aGVmRHJPRmVqYzBNQXZQd20za0tJR0tfRHAxdkNEcFRLY3dQaThsUDJEQXNCMVkwV2hUTzRDTDRZcGRmTTgzcjV5WUl3bW5jbzlaTnczeTl2T2p5SVozSzNEd3Q2UlYxZGZDWm5CTVV2b3dtci0tLTg3X3M3cGpaVVpPa2F4MVd5bTh6OGdLOVV4ZmhKMUVBcVdqNnRUMXNkQzByQnk5QUw2MEczLWFnS2lZSW9UbUtoWktUMFpXYjhTaUxrSVZzbzhmNmMw?oc=5",
-        "source": "The Guardian",
-        "date": "16 Nov"
-      },
-      {
-        "title": "NSW Economy Slumps Behind Nation Under Labor",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGxOLTJSZ2wyOXQwVktOdjFXR3o1Z05YdnVnQmEzV0doWXNvbS10Qm54dzNoUjk4NXF5REZWcmoxcTZGNHh0WUZxZWYtdVdLLVVYRzBhYU82TXMxajlsSDNSMURWY19CWVBsbTkzLU5udmlBclRjemtmZUdWZGRtWWZqLW83NWM?oc=5",
-        "source": "Mirage News",
-        "date": "18 Nov"
-      },
-      {
-        "title": "Housing slump prompts \u2018backflip\u2019 on underquoting changes",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNamV3U0hSMjBIOTdjLUlEdERjaFY4M0RLLURHb3pBWGlSSEY0ZXo3aC1kVGFhTWJ1a0lQaEJfay01MFZoazdIc2JRQ1lFS0pDMURXaVBaUWRSYVA1MkQySkJaYkd3OXpuOWc2VVFNT3p5TVRjaUNQUm5ZWHpXUHJzVU1QZ0Z2MXNwb3ZOM2VQSVBwSmtFdDk1SEtWNW9JNFhZalJaM21GQlZhMzZURkE0NnpTeDNZSGI3UEoybl8yLUNaRWIzTTJGZjBESXhCY3E5aGpwbEFySldVY0M3SlpPVVpR?oc=5",
-        "source": "SMH.com.au",
-        "date": "16 Nov"
-      }
-    ],
     "volume": {
-      "this": 13,
-      "last": 36
+      "this": 26,
+      "last": 39
     },
     "top_sources": [
       {
@@ -161,79 +161,80 @@
         "count": 5
       },
       {
-        "source": "Wisevoter",
-        "count": 2
+        "source": "Real Estate",
+        "count": 3
       },
       {
-        "source": "AFR",
-        "count": 1
+        "source": "Wisevoter",
+        "count": 3
       }
     ],
     "themes": [
       {
         "label": "Housing",
-        "count": 67
-      },
-      {
-        "label": "Budget",
-        "count": 31
-      },
-      {
-        "label": "Cost of living",
-        "count": 20
+        "count": 100
       },
       {
         "label": "Debt & tax",
-        "count": 19
+        "count": 46
+      },
+      {
+        "label": "Budget",
+        "count": 40
+      },
+      {
+        "label": "Cost of living",
+        "count": 39
       },
       {
         "label": "Jobs",
-        "count": 16
+        "count": 23
       }
     ]
   },
   "tiles": {
     "gdp_nat": {
-      "value": 0.4,
-      "period": "2026-Q2",
-      "change": 0.1,
+      "value": 0.3,
+      "period": "2026-Q3",
+      "change": -0.2,
       "change_kind": "pt",
-      "direction": "up",
+      "direction": "down",
       "spark": [
         1.1,
         0.7,
-        0.4,
-        0.2,
-        0.8,
         0.3,
-        0.6,
-        0.6,
-        -0.2,
-        -6.8,
-        3.4,
-        3.4,
-        2.2,
+        0.2,
         0.7,
-        -1.8,
-        3.7,
-        1.0,
-        0.9,
-        0.5,
-        0.9,
-        0.6,
         0.3,
+        0.7,
+        0.6,
+        -0.1,
+        -7.1,
+        3.6,
+        3.4,
+        2.4,
+        0.6,
+        -1.6,
+        3.6,
+        1.0,
+        0.8,
+        0.5,
+        0.7,
+        0.7,
         0.4,
-        0.0,
+        0.2,
+        0.1,
         0.3,
         0.2,
         0.3,
-        0.4,
-        0.4,
-        0.8,
+        0.7,
         0.5,
         0.9,
+        0.4,
+        0.8,
         0.3,
-        0.4
+        0.5,
+        0.3
       ],
       "spark_p": [
         "2018-Q1",
@@ -269,11 +270,12 @@
         "2025-Q3",
         "2025-Q4",
         "2026-Q1",
-        "2026-Q2"
+        "2026-Q2",
+        "2026-Q3"
       ],
       "year_ago": {
-        "value": 0.8,
-        "change": -0.4,
+        "value": 0.4,
+        "change": -0.1,
         "change_kind": "pt",
         "direction": "down"
       },
@@ -2620,11 +2622,11 @@
       "unit": "%"
     },
     "approvals": {
-      "value": 5152.0,
-      "period": "2026-09",
-      "change": 34.2,
+      "value": 3624.0,
+      "period": "2026-10",
+      "change": -29.5,
       "change_kind": "pct",
-      "direction": "up",
+      "direction": "down",
       "spark": [
         5009.0,
         5792.0,
@@ -2716,21 +2718,22 @@
         3712.0,
         5269.0,
         4779.0,
-        4729.0,
-        3168.0,
+        4737.0,
+        3169.0,
         5494.0,
-        4179.0,
-        4733.0,
-        4156.0,
-        2575.0,
         4239.0,
-        4435.0,
-        4446.0,
-        4488.0,
-        4822.0,
-        5301.0,
-        3839.0,
-        5152.0
+        4733.0,
+        4157.0,
+        2573.0,
+        4239.0,
+        4441.0,
+        4449.0,
+        4536.0,
+        4823.0,
+        5307.0,
+        3849.0,
+        5138.0,
+        3624.0
       ],
       "spark_p": [
         "2018-01",
@@ -2837,11 +2840,12 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
       "year_ago": {
-        "value": 5494.0,
-        "change": -6.2,
+        "value": 4239.0,
+        "change": -14.5,
         "change_kind": "pct",
         "direction": "down"
       },
@@ -3037,12 +3041,11 @@
       "unit": "%",
       "value": 4.85,
       "decimals": 2,
-      "period": "2026-11",
+      "period": "2026-12",
       "change": null,
       "change_kind": "pt",
       "direction": "flat",
       "spark": [
-        0.75,
         0.75,
         0.75,
         0.25,
@@ -3125,10 +3128,10 @@
         4.35,
         4.6,
         4.6,
+        4.85,
         4.85
       ],
       "spark_p": [
-        "2019-12",
         "2020-01",
         "2020-02",
         "2020-03",
@@ -3211,7 +3214,8 @@
         "2026-08",
         "2026-09",
         "2026-10",
-        "2026-11"
+        "2026-11",
+        "2026-12"
       ],
       "year_ago": {
         "value": 3.6,
@@ -3226,9 +3230,9 @@
       "section": "markets",
       "source": "RBA",
       "unit": "",
-      "value": 0.67,
+      "value": 0.66,
       "decimals": 2,
-      "period": "2026-11",
+      "period": "2026-12",
       "change": null,
       "change_kind": "pt",
       "direction": "flat",
@@ -3279,7 +3283,8 @@
         0.72,
         0.7,
         0.7,
-        0.67
+        0.66,
+        0.66
       ],
       "spark_p": [
         "2023-01",
@@ -3328,13 +3333,14 @@
         "2026-08",
         "2026-09",
         "2026-10",
-        "2026-11"
+        "2026-11",
+        "2026-12"
       ],
       "year_ago": {
-        "value": 0.65,
-        "change": 0.0,
+        "value": 0.67,
+        "change": -0.0,
         "change_kind": "pt",
-        "direction": "up"
+        "direction": "down"
       },
       "prefix": "US$"
     },
@@ -3344,14 +3350,13 @@
       "section": "markets",
       "source": "RBA",
       "unit": "%",
-      "value": 5.26,
+      "value": 4.99,
       "decimals": 2,
-      "period": "2026-10",
+      "period": "2026-11",
       "change": null,
       "change_kind": "pt",
       "direction": "flat",
       "spark": [
-        1.15,
         1.2,
         1.16,
         0.98,
@@ -3434,10 +3439,10 @@
         4.92,
         5.01,
         5.28,
-        5.26
+        5.26,
+        4.99
       ],
       "spark_p": [
-        "2019-11",
         "2019-12",
         "2020-01",
         "2020-02",
@@ -3520,11 +3525,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "year_ago": {
-        "value": 4.23,
-        "change": 1.0,
+        "value": 4.42,
+        "change": 0.6,
         "change_kind": "pt",
         "direction": "up"
       }
